@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunidad Campesina Santa Lucía de Ferreñafe</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#historia">Nuestra Historia</a></li>
+            <li><a href="#cultura">Cultura y Sectores</a></li>
+            <li><a href="#galeria">Galería Fotográfica</a></li>
+            <li><a href="#tramites">Trámites y Citas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <section id="historia">
+        <h1>Nuestra Historia</h1>
+        <p><strong>"Tierra de la Doble Fe - Comunidad Santa Lucía de Ferreñafe"</strong></p>
+        <p>Santa Lucía de Ferreñafe es una comunidad ancestral que tiene sus raíces en la cultura Sicán...</p>
+    </section>
+
+    <section id="cultura">
+        <h1>Cultura y Sectores</h1>
+        <p>La cultura de Santa Lucía es una mezcla de la herencia Sicán y las tradiciones españolas...</p>
+    </section>
+
+    <section id="galeria">
+        <h1>Galería Fotográfica</h1>
+        <div class="gallery">
+            <img src="file_00000000add471f59bdf4324187f9925.jpg" alt="Comunidad Santa Lucia">
+            <img src="file_00000000d22471f5ab65789d298dcb38.jpg" alt="Paisaje Santa Lucia">
+            <img src="file_000000002f70720eb23058b1167392dd.jpg" alt="Celebración Comunitaria">
+        </div>
+    </section>
+
+    <section id="tramites">
+        <h1>Trámites y Citas</h1>
+        <form action="/submit_form" method="POST">
+            <label for="name">Nombre Completo:</label>
+            <input type="text" id="name" name="name" required><br><br>
+            <label for="phone">Teléfono:</label>
+            <input type="text" id="phone" name="phone" required><br><br>
+            <label for="email">Correo Electrónico:</label>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="date">Fecha Solicitada:</label>
+            <input type="date" id="date" name="date" required><br><br>
+            <label for="reason">Motivo de la Cita:</label>
+            <textarea id="reason" name="reason" required></textarea><br><br>
+            <input type="submit" value="Solicitar Cita">
+        </form>
+    </section>
+
+    <section id="contacto">
+        <h1>Contacto</h1>
+        <p>Para cualquier duda, consulta o solicitud, puedes ponerte en contacto con nosotros:</p>
+        <p><strong>Dirección:</strong> AV. Andrés Avelino Cáceres Nro. 274, P.J. San Martín de Porras, Ferreñafe, Lambayeque, Perú.</p>
+        <p><strong>Teléfono:</strong> 930 705 190</p>
+        <p><strong>Correo Electrónico:</strong> comunidadcsldf1989@gmail.com</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Comunidad Campesina Santa Lucía de Ferreñafe. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
